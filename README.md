@@ -63,6 +63,8 @@ Rupee(100).split(3);                  // [₹33.34, ₹33.33, ₹33.33]
 Rupee(1000).allocate([50, 30, 20]);   // [₹500.00, ₹300.00, ₹200.00]
 ```
 
+`split` gives the extra paise to the first shares, one each, and the same amount always splits the same way. So when friends share a bill, put whoever made the bill first in the list, and they take the extra paisa.
+
 ## Format
 
 ```dart

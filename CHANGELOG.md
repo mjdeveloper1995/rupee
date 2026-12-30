@@ -1,3 +1,7 @@
+## 0.1.1
+
+- README: who gets the extra paisa in a `split`.
+
 ## 0.1.0
 
 First release.
