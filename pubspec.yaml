@@ -2,7 +2,7 @@ name: rupee
 description: >-
   Exact Indian money for Dart and Flutter. Whole paise instead of doubles, with
   lakh and crore formatting, fair splits, GST, and amounts in words.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/mjdeveloper1995/rupee
 issue_tracker: https://github.com/mjdeveloper1995/rupee/issues
 topics:
